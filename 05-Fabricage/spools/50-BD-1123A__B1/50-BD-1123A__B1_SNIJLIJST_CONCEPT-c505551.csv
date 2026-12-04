@@ -1,0 +1,8 @@
+piece,spool,length_mm,bore,item,from,to
+S1-P1,S1,1335.0,50,PIPE-NPS2-SCHSTD-A106B,head,co_50bd1123a_b1_e1/p1
+S1-P2,S1,1250.0,50,PIPE-NPS2-SCHSTD-A106B,co_50bd1123a_b1_e1/p2,co_50bd1123a_valvcontrolnpsclrf1-fl-in/p1
+S2-P1,S2,213.0,50,PIPE-NPS2-SCHSTD-A106B,co_50bd1123a_valvchecknpsclrf1-fl-out/p1,co_50bd1123a_valvgatenpsclrf1-fl-in/p1
+S3-P1,S3,833.2,50,PIPE-NPS2-SCHSTD-A106B,co_50bd1123a_valvgatenpsclrf1-fl-out/p1,co_50bd1123a_b1_e2/p1
+S3-P2,S3,1409.0,50,PIPE-NPS2-SCHSTD-A106B,co_50bd1123a_b1_e2/p2,co_50bd1123a_tee1/p1
+S3-P3,S3,1409.0,50,PIPE-NPS2-SCHSTD-A106B,co_50bd1123a_tee1/p2,co_50bd1123a_b1_e3/p1
+S3-P4,S3,1477.9,50,PIPE-NPS2-SCHSTD-A106B,co_50bd1123a_b1_e3/p2,tail

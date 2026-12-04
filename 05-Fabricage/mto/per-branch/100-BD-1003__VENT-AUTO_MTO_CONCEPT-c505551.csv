@@ -1,0 +1,20 @@
+# aiiso-mto=0.25.0
+# branch=/100-BD-1003/VENT-AUTO
+# spec=STD-ASME-CL300-CS
+# revision=c5055514cc0e9d5fd6e9f8f9d1359c2b87bfc9fc
+# catalogue=asme
+# catalogue_version=0.1.5
+# exporter_version=plant_core.mto 0.25.0
+# catalogue_sha256=1f220ad985ca05570dcec4f4b15a745eecac20d2ed58160be0fe279d16f55845
+# layout=rows
+# bolt_rules=nut_height=1.0xd; nuts_per_bolt=2; protrusion=3.0xp; protrusion_min=3.0mm; protrusion_unknown=5.0mm; length_step=metric:5.0mm,inch:6.35mm; bolt_table=table; table_protrusion=1.0xp; flange_end_types=FL; flange_bolting=0; flange_thickness_mm=0; nozzle_flange_mm=0
+# cl_rules=bend=ip; reducer_bore=large; ip_tolerance=0.5mm
+# qualification=maatvoering uit de normcatalogus, niet geverifieerd; 7 varianten wijken af van de normtekst; materiaal en aansluitingen deels onbekend; praktijkwaarden indicatief; geen gekwalificeerde buisklasse (de klant valideert)
+kind,spec_item,family,bore,variant,description,modelled,modelled_unit,modelled_status,fabrication,fabrication_unit,fabrication_status,procurement,procurement_unit,procurement_status,status,reason,refs,length_mm,length_status
+component,FLAN-BL-NPS0.75-CL300-RF-A105,FBLI,20.0,FLAN-BL-NPS0.75-CL300-RF-A105,FBLI FLAN-BL-NPS0.75-CL300-RF-A105 DN20 FL-CL300-RF,1.0,pcs,computed,1.0,pcs,computed,1.0,pcs,computed,resolved,,co_100bd1003_bl1,,
+component,FLAN-WN-NPS0.75-CL300-RF-A105,FLAN,20.0,FLAN-WN-NPS0.75-CL300-RF-A105,FLAN FLAN-WN-NPS0.75-CL300-RF-A105 DN20 FL-CL300-RF,1.0,pcs,computed,1.0,pcs,computed,1.0,pcs,computed,resolved,,co_100bd1003_fl1,,
+component,GASK-SPIRAL-CGI-NPS0.75-CL300-FREE,GASK,20.0,GASK-SPIRAL-CGI-NPS0.75-CL300-FREE,GASK GASK-SPIRAL-CGI-NPS0.75-CL300-FREE DN20 FL-CL300-RF,2.0,pcs,computed,2.0,pcs,computed,2.0,pcs,computed,resolved,,co_100bd1003_ga1;co_100bd1003_ga2,,
+component,VALV-GATE-NPS0.75-CL300-RF,VALV,20.0,VALV-GATE-NPS0.75-CL300-RF,VALV VALV-GATE-NPS0.75-CL300-RF DN20 FL-CL300-RF,1.0,pcs,computed,1.0,pcs,computed,1.0,pcs,computed,resolved,,co_100bd1003_v1,,
+tube,PIPE-NPS0.75-SCHXS-A106B,TUBE,20.0,PIPE-NPS0.75-SCHXS-A106B,TUBE PIPE-NPS0.75-SCHXS-A106B DN20,100.0,mm,computed,100.0,mm,computed,,mm,not-run,unresolved,"head sluit aan op co_100bd1003_tee1/p3: ASME-TAP-DN100X20 p3 (SW): insteek-/indraailengte ontbreekt in de catalogus (p-point op de mond, niet op het buiseinde); snijlengte unresolved; uitweg: de tweeling ASME-TAP-DN100X20-SW3000 met de bronvaste socket uit OLET-SW-NPS0.75-CL3000 (een nieuwe bouw met build mode upsert kiest hem, p3 en de aftak schuiven dan naar de run)",head->co_100bd1003_fl1/p1,,
+bolt,,BOLT,20.0,FLAN-WN-NPS0.75-CL300-RF-A105,"BOLT 5/8"" x 75 mm DN20 (4 per verbinding, uit FLAN-WN-NPS0.75-CL300-RF-A105, FLAN-BL-NPS0.75-CL300-RF-A105)",8.0,pcs,computed,8.0,pcs,computed,8.0,pcs,computed,resolved,,co_100bd1003_fl1|co_100bd1003_v1;co_100bd1003_v1|co_100bd1003_bl1,75.0,computed
+nut,,NUT,20.0,FLAN-WN-NPS0.75-CL300-RF-A105,"NUT 5/8"" DN20 (2 per bout, uit FLAN-WN-NPS0.75-CL300-RF-A105, FLAN-BL-NPS0.75-CL300-RF-A105)",16.0,pcs,computed,16.0,pcs,computed,16.0,pcs,computed,resolved,,co_100bd1003_fl1|co_100bd1003_v1;co_100bd1003_v1|co_100bd1003_bl1,,

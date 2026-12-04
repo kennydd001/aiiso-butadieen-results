@@ -1,0 +1,5 @@
+tag;setpoint;class;XZV-1001 | close;XZV-1002 | close;XZV-1003 | close;XZV-1004 | close;XZV-1021 | close;XZV-1022 | close;P-1001A | stop;P-1001B | stop;P-1002A | stop;P-1002B | stop;P-1003 | stop
+LZAHH-1002;niveau hoog-hoog;I-1;;X;X;;;;;;;;
+PZAHH-1002;druk hoog-hoog;I-2;;X;X;;;;;;;;
+HZS-1001;noodstop / gas / vlam;I-3;X;X;X;X;X;X;X;X;X;X;X
+LZALL-1002;niveau laag-laag;I-4;;;;;;;X;X;X;X;X

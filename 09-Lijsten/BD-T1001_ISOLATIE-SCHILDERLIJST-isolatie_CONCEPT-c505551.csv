@@ -1,0 +1,62 @@
+# aiiso-lists="insulation-paint"
+# sheet="insulation"
+# version="0.1.0"
+# status="concept"
+# project="Butadieenopslag T-1001"
+# project_id="BD-T1001"
+# language="nl"
+# revision="c5055514cc0e9d5fd6e9f8f9d1359c2b87bfc9fc"
+# catalogue_version="0.1.5"
+# catalogue_sha256="1f220ad985ca05570dcec4f4b15a745eecac20d2ed58160be0fe279d16f55845"
+# exporter_version="0.1.0"
+# linelist="ok"
+# pid="ok"
+Lijn,Gebied,P&ID-nummer,Iso-nummer,Spec,Medium,Bedrijfstemperatuur (°C),Ontwerptemperatuur max (°C),Ontwerptemperatuur min (°C),Tracing,Isolatiecode,Isolatiedikte (mm),Bron isolatiedikte,DN,Buis-OD (mm),Rechte buis (m),Buisoppervlak (m²),Manteloppervlak (m²),Bochten,T-stukken,Verlopen,Kleppen,Flenzen,Isolatiemateriaal,Beplating,Dampremmer,CUI-coating onder isolatie,Kleppen- en flenskappen,Open punten
+/100-BD-1001,unresolved,PID-BD-1001-01,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,20,26.67,0.1,0.008,n.v.t.,0,0,0,1,1,unresolved,unresolved,unresolved,unresolved,unresolved,
+/100-BD-1001,unresolved,PID-BD-1001-01,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,100,114.3,61.691,22.152,n.v.t.,5,0,0,4,8,unresolved,unresolved,unresolved,unresolved,unresolved,
+/100-BD-1003,unresolved,PID-BD-1001-01,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,20,26.67,0.1,0.008,n.v.t.,0,0,0,1,1,unresolved,unresolved,unresolved,unresolved,unresolved,
+/100-BD-1003,unresolved,PID-BD-1001-01,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,100,114.3,67.418,24.209,n.v.t.,5,0,0,3,6,unresolved,unresolved,unresolved,unresolved,unresolved,
+/100-BD-1020,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,20,26.67,0.2,0.017,n.v.t.,0,0,0,2,2,unresolved,unresolved,unresolved,unresolved,unresolved,
+/100-BD-1020,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,100,114.3,44.645,16.031,n.v.t.,3,5,0,2,6,unresolved,unresolved,unresolved,unresolved,unresolved,
+/100-BD-1026,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,20,26.67,0.2,0.017,n.v.t.,0,0,0,2,2,unresolved,unresolved,unresolved,unresolved,unresolved,
+/100-BD-1026,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,100,114.3,23.73,8.521,n.v.t.,2,2,0,2,4,unresolved,unresolved,unresolved,unresolved,unresolved,
+/100-BD-1122A,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,20,26.67,0.1,0.008,n.v.t.,0,0,0,1,1,unresolved,unresolved,unresolved,unresolved,unresolved,
+/100-BD-1122A,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,100,114.3,6.023,2.163,n.v.t.,2,1,0,2,5,unresolved,unresolved,unresolved,unresolved,unresolved,
+/100-BD-1122B,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,20,26.67,0.1,0.008,n.v.t.,0,0,0,1,1,unresolved,unresolved,unresolved,unresolved,unresolved,
+/100-BD-1122B,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,100,114.3,6.023,2.163,n.v.t.,2,1,0,2,5,unresolved,unresolved,unresolved,unresolved,unresolved,
+/150-FL-1005,unresolved,PID-BD-1001-01,unresolved,STD-ASME-CL150-CS,butadieen (afblaas),20,55,-10,geen,geen,0,lijnlijst,20,26.67,0.2,0.017,n.v.t.,0,0,0,2,2,unresolved,unresolved,unresolved,unresolved,unresolved,
+/150-FL-1005,unresolved,PID-BD-1001-01,unresolved,STD-ASME-CL150-CS,butadieen (afblaas),20,55,-10,geen,geen,0,lijnlijst,100,unresolved,0,0,n.v.t.,0,0,0,2,2,unresolved,unresolved,unresolved,unresolved,unresolved,
+/150-FL-1005,unresolved,PID-BD-1001-01,unresolved,STD-ASME-CL150-CS,butadieen (afblaas),20,55,-10,geen,geen,0,lijnlijst,150,168.28,69.167,36.565,n.v.t.,3,1,2,2,9,unresolved,unresolved,unresolved,unresolved,unresolved,
+/200-BD-1002,unresolved,PID-BD-1001-01,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,20,26.67,0.1,0.008,n.v.t.,0,0,0,1,1,unresolved,unresolved,unresolved,unresolved,unresolved,
+/200-BD-1002,unresolved,PID-BD-1001-01,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,200,219.07,60.603,41.71,n.v.t.,5,0,0,4,6,unresolved,unresolved,unresolved,unresolved,unresolved,
+/200-BD-1016,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,20,26.67,0.2,0.017,n.v.t.,0,0,0,2,2,unresolved,unresolved,unresolved,unresolved,unresolved,
+/200-BD-1016,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,200,219.07,28.328,19.497,n.v.t.,2,2,0,2,4,unresolved,unresolved,unresolved,unresolved,unresolved,
+/200-BD-1112A,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,20,26.67,0.1,0.008,n.v.t.,0,0,0,1,1,unresolved,unresolved,unresolved,unresolved,unresolved,
+/200-BD-1112A,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,150,unresolved,0,0,n.v.t.,0,0,1,0,1,unresolved,unresolved,unresolved,unresolved,unresolved,
+/200-BD-1112A,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,200,219.07,3.79,2.609,n.v.t.,2,1,0,2,4,unresolved,unresolved,unresolved,unresolved,unresolved,
+/200-BD-1112B,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,20,26.67,0.1,0.008,n.v.t.,0,0,0,1,1,unresolved,unresolved,unresolved,unresolved,unresolved,
+/200-BD-1112B,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,150,unresolved,0,0,n.v.t.,0,0,1,0,1,unresolved,unresolved,unresolved,unresolved,unresolved,
+/200-BD-1112B,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,200,219.07,3.79,2.609,n.v.t.,2,1,0,2,4,unresolved,unresolved,unresolved,unresolved,unresolved,
+/300-BD-1010,unresolved,PID-BD-1001-01,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,20,26.67,0.1,0.008,n.v.t.,0,0,0,1,1,unresolved,unresolved,unresolved,unresolved,unresolved,
+/300-BD-1010,unresolved,PID-BD-1001-01,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,80,unresolved,0,0,n.v.t.,0,0,0,0,1,unresolved,unresolved,unresolved,unresolved,unresolved,
+/300-BD-1010,unresolved,PID-BD-1001-01,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,100,114.3,1.541,0.553,n.v.t.,0,0,1,1,2,unresolved,unresolved,unresolved,unresolved,unresolved,
+/300-BD-1010,unresolved,PID-BD-1001-01,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,125,unresolved,0,0,n.v.t.,0,0,0,0,2,unresolved,unresolved,unresolved,unresolved,unresolved,
+/300-BD-1010,unresolved,PID-BD-1001-01,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,150,168.28,2.519,1.332,n.v.t.,0,0,2,2,4,unresolved,unresolved,unresolved,unresolved,unresolved,
+/300-BD-1010,unresolved,PID-BD-1001-01,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,200,unresolved,0,0,n.v.t.,0,0,0,0,2,unresolved,unresolved,unresolved,unresolved,unresolved,
+/300-BD-1010,unresolved,PID-BD-1001-01,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,300,323.85,29.291,29.801,n.v.t.,1,5,5,4,10,unresolved,unresolved,unresolved,unresolved,unresolved,
+/50-BD-1011,unresolved,PID-BD-1001-01,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,50,60.33,9.869,1.87,n.v.t.,1,0,0,2,6,unresolved,unresolved,unresolved,unresolved,unresolved,
+/50-BD-1123A,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,20,26.67,0.1,0.008,n.v.t.,0,0,0,1,1,unresolved,unresolved,unresolved,unresolved,unresolved,
+/50-BD-1123A,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,50,60.33,7.927,1.502,n.v.t.,3,0,0,3,4,unresolved,unresolved,unresolved,unresolved,unresolved,
+/50-BD-1123B,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,20,26.67,0.1,0.008,n.v.t.,0,0,0,1,1,unresolved,unresolved,unresolved,unresolved,unresolved,
+/50-BD-1123B,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,50,60.33,7.527,1.426,n.v.t.,3,0,0,3,4,unresolved,unresolved,unresolved,unresolved,unresolved,
+/50-BD-1133,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,20,26.67,0.1,0.008,n.v.t.,0,0,0,1,1,unresolved,unresolved,unresolved,unresolved,unresolved,
+/50-BD-1133,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,50,60.33,7.64,1.448,n.v.t.,3,0,0,3,4,unresolved,unresolved,unresolved,unresolved,unresolved,
+/80-BD-1030,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,20,26.67,0.3,0.025,n.v.t.,0,0,0,3,3,unresolved,unresolved,unresolved,unresolved,unresolved,
+/80-BD-1030,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,50,unresolved,0,0,n.v.t.,0,0,1,0,1,unresolved,unresolved,unresolved,unresolved,unresolved,
+/80-BD-1030,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,80,88.9,53.497,14.941,n.v.t.,6,1,0,3,7,unresolved,unresolved,unresolved,unresolved,unresolved,
+/80-BD-1113A,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,20,26.67,0.1,0.008,n.v.t.,0,0,0,1,1,unresolved,unresolved,unresolved,unresolved,unresolved,
+/80-BD-1113A,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,80,88.9,7.048,1.968,n.v.t.,3,0,0,3,6,unresolved,unresolved,unresolved,unresolved,unresolved,
+/80-BD-1113A,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,100,unresolved,0,0,n.v.t.,0,0,1,0,0,unresolved,unresolved,unresolved,unresolved,unresolved,
+/80-BD-1113B,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,20,26.67,0.1,0.008,n.v.t.,0,0,0,1,1,unresolved,unresolved,unresolved,unresolved,unresolved,
+/80-BD-1113B,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,80,88.9,7.048,1.968,n.v.t.,3,0,0,3,6,unresolved,unresolved,unresolved,unresolved,unresolved,
+/80-BD-1113B,unresolved,PID-BD-1001-02,unresolved,STD-ASME-CL300-CS,butadieen,20,55,-10,geen,geen,0,lijnlijst,100,unresolved,0,0,n.v.t.,0,0,1,0,0,unresolved,unresolved,unresolved,unresolved,unresolved,

@@ -1,0 +1,147 @@
+steun;id;lijn;branch;atta;x_mm;y_mm;z_mm;dn;functie;uitvoering;standaard;drager;afstand_tot_drager_mm;last;status;opmerking
+S01;sp_co_atta_1;100-BD-1001;/100-BD-1001/B1;co_atta_1;41900;-1000;900;100;rest;shoe;SHW-100;STD-03;157.2;unresolved;concept: constructeur bevestigt;STD-03: concept, constructeur bevestigt
+S02;sp_co_atta_2;100-BD-1001;/100-BD-1001/B1;co_atta_2;41472;-1000;900;100;rest;shoe;SHW-100;PST-02;157.2;unresolved;gekoppeld;PST-02: indicatief steunstaal, constructeur toetst (aiiso su)
+S03;sp_co_atta_3;100-BD-1001;/100-BD-1001/B1;co_atta_3;40878;-1000;4657.1;100;rest;shoe;SHW-100;PST-03;157.2;unresolved;gekoppeld;PST-03: indicatief steunstaal, constructeur toetst (aiiso su)
+S04;sp_co_atta_4;100-BD-1001;/100-BD-1001/B1;co_atta_4;37000;-1000;4657.1;100;rest;shoe;SHW-100;PR-100-TL5;157.2;unresolved;gekoppeld;
+S05;sp_co_atta_5;100-BD-1001;/100-BD-1001/B1;co_atta_5;34000;-1000;4657.1;100;guide;shoe;SHW-100;PR-100 liggers;157.2;unresolved;gekoppeld;
+S06;sp_co_atta_6;100-BD-1001;/100-BD-1001/B1;co_atta_6;31000;-1000;4657.1;100;rest;shoe;SHW-100;PR-100-TL4;157.2;unresolved;gekoppeld;
+S07;sp_co_atta_7;100-BD-1001;/100-BD-1001/B1;co_atta_7;28000;-1000;4657.1;100;rest;shoe;SHW-100;PR-100 liggers;157.2;unresolved;gekoppeld;
+S08;sp_co_atta_8;100-BD-1001;/100-BD-1001/B1;co_atta_8;25000;-1000;4657.1;100;guide;shoe;SHW-100;PR-100-TL3;157.2;unresolved;gekoppeld;
+S09;sp_co_atta_9;100-BD-1001;/100-BD-1001/B1;co_atta_9;22000;-1000;4657.1;100;rest;shoe;SHW-100;PR-100 liggers;157.2;unresolved;gekoppeld;
+S10;sp_co_atta_10;100-BD-1001;/100-BD-1001/B1;co_atta_10;19000;-1000;4657.1;100;rest;shoe;SHW-100;PR-100-TL2;157.2;unresolved;gekoppeld;
+S11;sp_co_atta_11;100-BD-1001;/100-BD-1001/B1;co_atta_11;16000;-1000;4657.1;100;guide;shoe;SHW-100;PR-100 liggers;157.2;unresolved;gekoppeld;
+S12;sp_co_atta_12;100-BD-1001;/100-BD-1001/B1;co_atta_12;13000;-1000;4657.1;100;rest;shoe;SHW-100;PR-100-TL1;157.2;unresolved;gekoppeld;
+S13;sp_co_atta_13;100-BD-1001;/100-BD-1001/B1;co_atta_13;9178.6;-1000;4657.1;100;rest;shoe;SHW-100;SEC-01;157.2;unresolved;concept: constructeur bevestigt;SEC-01: concept, constructeur bevestigt
+S14;sp_co_atta_14;100-BD-1001;/100-BD-1001/B1;co_atta_14;8700;-1000;8000;100;guide;clamp;unresolved;ST-100-L1W;200;unresolved;gekoppeld;
+S15;sp_co_atta_15;100-BD-1001;/100-BD-1001/B1;co_atta_15;8700;-1000;12500;100;guide;clamp;unresolved;ST-100-L2W;200;unresolved;gekoppeld;
+S16;sp_co_atta_16;100-BD-1001;/100-BD-1001/B1;co_atta_16;8700;-1000;17000;100;guide;clamp;unresolved;ST-100-L3W;200;unresolved;gekoppeld;
+S17;sp_co_atta_17;100-BD-1001;/100-BD-1001/B1;co_atta_17;8700;-1000;21900;100;axial_stop;shell_with_t;unresolved;ST-100-L4W;200;unresolved;gekoppeld;
+S18;sp_co_atta_18;100-BD-1001;/100-BD-1001/B1;co_atta_18;5400;-1000;22200;100;rest;shoe;SHW-100;STD-04;157.2;unresolved;concept: constructeur bevestigt;STD-04: concept, constructeur bevestigt
+S19;sp_co_atta_19;100-BD-1003;/100-BD-1003/B1;co_atta_19;-500;-2100;22200;100;rest;shoe;SHW-100;STD-05;157.2;unresolved;concept: constructeur bevestigt;STD-05: concept, constructeur bevestigt
+S20;sp_co_atta_20;100-BD-1003;/100-BD-1003/B1;co_atta_20;2000;-2100;22200;100;rest;shoe;SHW-100;STD-06;157.2;unresolved;concept: constructeur bevestigt;STD-06: concept, constructeur bevestigt
+S21;sp_co_atta_21;100-BD-1003;/100-BD-1003/B1;co_atta_21;5400;-2100;22200;100;rest;shoe;SHW-100;STD-07;157.2;unresolved;concept: constructeur bevestigt;STD-07: concept, constructeur bevestigt
+S22;sp_co_atta_22;100-BD-1003;/100-BD-1003/B1;co_atta_22;8700;-2100;21900;100;axial_stop;shell_with_t;unresolved;ST-100-L4W;200;unresolved;gekoppeld;
+S23;sp_co_atta_23;100-BD-1003;/100-BD-1003/B1;co_atta_23;8700;-2100;16800;100;guide;clamp;unresolved;ST-100-L3W;200;unresolved;gekoppeld;
+S24;sp_co_atta_24;100-BD-1003;/100-BD-1003/B1;co_atta_24;8700;-2100;12300;100;guide;clamp;unresolved;ST-100-L2W;200;unresolved;gekoppeld;
+S25;sp_co_atta_25;100-BD-1003;/100-BD-1003/B1;co_atta_25;8700;-2100;7800;100;guide;clamp;unresolved;ST-100-L1W;200;unresolved;gekoppeld;
+S26;sp_co_atta_26;100-BD-1003;/100-BD-1003/B1;co_atta_26;9178.6;-2100;4657.1;100;rest;shoe;SHW-100;SEC-01;157.2;unresolved;concept: constructeur bevestigt;SEC-01: concept, constructeur bevestigt
+S27;sp_co_atta_27;100-BD-1003;/100-BD-1003/B1;co_atta_27;13000;-2100;4657.1;100;rest;shoe;SHW-100;PR-100-TL1;157.2;unresolved;gekoppeld;
+S28;sp_co_atta_28;100-BD-1003;/100-BD-1003/B1;co_atta_28;16000;-2100;4657.1;100;guide;shoe;SHW-100;PR-100 liggers;157.2;unresolved;gekoppeld;
+S29;sp_co_atta_29;100-BD-1003;/100-BD-1003/B1;co_atta_29;19000;-2100;4657.1;100;rest;shoe;SHW-100;PR-100-TL2;157.2;unresolved;gekoppeld;
+S30;sp_co_atta_30;100-BD-1003;/100-BD-1003/B1;co_atta_30;22000;-2100;4657.1;100;rest;shoe;SHW-100;PR-100 liggers;157.2;unresolved;gekoppeld;
+S31;sp_co_atta_31;100-BD-1003;/100-BD-1003/B1;co_atta_31;25000;-2100;4657.1;100;guide;shoe;SHW-100;PR-100-TL3;157.2;unresolved;gekoppeld;
+S32;sp_co_atta_32;100-BD-1003;/100-BD-1003/B1;co_atta_32;28000;-2100;4657.1;100;rest;shoe;SHW-100;PR-100 liggers;157.2;unresolved;gekoppeld;
+S33;sp_co_atta_33;100-BD-1003;/100-BD-1003/B1;co_atta_33;31000;-2100;4657.1;100;rest;shoe;SHW-100;PR-100-TL4;157.2;unresolved;gekoppeld;
+S34;sp_co_atta_34;100-BD-1003;/100-BD-1003/B1;co_atta_34;34000;-2100;4657.1;100;guide;shoe;SHW-100;PR-100 liggers;157.2;unresolved;gekoppeld;
+S35;sp_co_atta_35;100-BD-1003;/100-BD-1003/B1;co_atta_35;37000;-2100;4657.1;100;rest;shoe;SHW-100;PR-100-TL5;157.2;unresolved;gekoppeld;
+S36;sp_co_atta_36;100-BD-1003;/100-BD-1003/B1;co_atta_36;40000;-2100;4657.1;100;rest;shoe;SHW-100;PR-100 liggers;157.2;unresolved;gekoppeld;
+S38;sp_co_atta_38;100-BD-1003;/100-BD-1003/B1;co_atta_38;41472;-2100;900;100;rest;shoe;SHW-100;PST-05;157.2;unresolved;gekoppeld;PST-05: indicatief steunstaal, constructeur toetst (aiiso su)
+S39;sp_co_atta_39;100-BD-1003;/100-BD-1003/B1;co_atta_39;42850;-2100;900;100;rest;shoe;SHW-100;PST-04;157.2;unresolved;gekoppeld;PST-04: indicatief steunstaal, constructeur toetst (aiiso su)
+S40;sp_co_atta_37;100-BD-1020;/100-BD-1020/B1;co_atta_37;28000;-50;4657.1;100;rest;shoe;SHW-100;PR-100 liggers;157.2;unresolved;gekoppeld;
+S42;sp_co_atta_41;100-BD-1020;/100-BD-1020/B1;co_atta_41;22000;-50;4657.1;100;guide;shoe;SHW-100;PR-100 liggers;157.2;unresolved;gekoppeld;
+S44;sp_co_atta_43;100-BD-1020;/100-BD-1020/B1;co_atta_43;16000;-50;4657.1;100;rest;shoe;SHW-100;PR-100 liggers;157.2;unresolved;gekoppeld;
+S45;sp_co_atta_44;100-BD-1020;/100-BD-1020/B1;co_atta_44;13000;-50;4657.1;100;guide;shoe;SHW-100;PR-100-TL1;157.2;unresolved;gekoppeld;
+S46;sp_co_atta_45;100-BD-1020;/100-BD-1020/B1;co_atta_45;10000;-50;4657.1;100;rest;shoe;SHW-100;PR-100 liggers;157.2;unresolved;gekoppeld;
+S47;sp_co_atta_46;100-BD-1020;/100-BD-1020/B1;co_atta_46;9178.6;-50;4657.1;100;rest;shoe;SHW-100;SEC-01;157.2;unresolved;concept: constructeur bevestigt;SEC-01: concept, constructeur bevestigt
+S48;sp_co_atta_47;100-BD-1020;/100-BD-1020/B1;co_atta_47;8700;-50;8000;100;guide;clamp;unresolved;ST-100-L1W;200;unresolved;gekoppeld;
+S49;sp_co_atta_48;100-BD-1020;/100-BD-1020/B1;co_atta_48;8700;-50;12500;100;guide;clamp;unresolved;ST-100-L2W;200;unresolved;gekoppeld;
+S50;sp_co_atta_49;100-BD-1020;/100-BD-1020/B1;co_atta_49;8700;-50;17000;100;guide;clamp;unresolved;ST-100-L3W;200;unresolved;gekoppeld;
+S51;sp_co_atta_50;100-BD-1020;/100-BD-1020/B1;co_atta_50;8700;-50;21900;100;axial_stop;shell_with_t;unresolved;ST-100-L4W;200;unresolved;gekoppeld;
+S52;sp_co_atta_51;100-BD-1020;/100-BD-1020/B1;co_atta_51;5400;-50;22200;100;rest;shoe;SHW-100;STD-08;157.2;unresolved;concept: constructeur bevestigt;STD-08: concept, constructeur bevestigt
+S53;sp_co_atta_53;100-BD-1026;/100-BD-1026/B1;co_atta_53;25000;400;4657.1;100;rest;shoe;SHW-100;PR-100-TL3;157.2;unresolved;gekoppeld;
+S54;sp_co_atta_54;100-BD-1026;/100-BD-1026/B1;co_atta_54;28000;400;4657.1;100;rest;shoe;SHW-100;PR-100 liggers;157.2;unresolved;gekoppeld;
+S55;sp_co_atta_55;100-BD-1026;/100-BD-1026/B1;co_atta_55;31000;400;4657.1;100;guide;shoe;SHW-100;PR-100-TL4;157.2;unresolved;gekoppeld;
+S56;sp_co_atta_56;100-BD-1026;/100-BD-1026/B1;co_atta_56;34000;400;4657.1;100;rest;shoe;SHW-100;PR-100 liggers;157.2;unresolved;gekoppeld;
+S57;sp_co_atta_57;100-BD-1026;/100-BD-1026/B1;co_atta_57;37000;400;4657.1;100;rest;shoe;SHW-100;PR-100-TL5;157.2;unresolved;gekoppeld;
+S58;sp_co_atta_58;100-BD-1026;/100-BD-1026/B1;co_atta_58;40000;400;4657.1;100;guide;shoe;SHW-100;PR-100 liggers;157.2;unresolved;gekoppeld;
+S60;sp_co_atta_60;100-BD-1026;/100-BD-1026/B1;co_atta_60;41472;400;900;100;rest;shoe;SHW-100;PST-07;157.2;unresolved;gekoppeld;PST-07: indicatief steunstaal, constructeur toetst (aiiso su)
+S61;sp_co_atta_61;100-BD-1026;/100-BD-1026/B1;co_atta_61;42850;400;900;100;rest;shoe;SHW-100;PST-06;157.2;unresolved;gekoppeld;PST-06: indicatief steunstaal, constructeur toetst (aiiso su)
+S62;sp_co_atta_59;100-BD-1122A;/100-BD-1122A/B1;co_atta_59;23500;2920;3570;100;guide;clamp;unresolved;PL-1002 liggers;165;unresolved;gekoppeld;PL-1002 liggers: indicatief steunstaal, constructeur toetst (aiiso su)
+S63;sp_co_atta_62;100-BD-1122A;/100-BD-1122A/B1;co_atta_62;23500;1500;5800;100;rest;shoe;unresolved;PR-100-N2L;200;unresolved;gekoppeld;
+S64;sp_co_atta_64;100-BD-1122B;/100-BD-1122B/B1;co_atta_64;26000;2920;3570;100;guide;clamp;unresolved;PL-1002 liggers;165;unresolved;gekoppeld;PL-1002 liggers: indicatief steunstaal, constructeur toetst (aiiso su)
+S65;sp_co_atta_65;100-BD-1122B;/100-BD-1122B/B1;co_atta_65;26000;1500;5800;100;rest;shoe;unresolved;PR-100-N2L;200;unresolved;gekoppeld;
+S67;sp_co_atta_67;150-FL-1005;/150-FL-1005/B1;co_atta_67;1200;-225;22900;150;rest;shoe;SHW-100;PST-08;184.1;unresolved;gekoppeld;PST-08: indicatief steunstaal, constructeur toetst (aiiso su)
+S68;sp_co_atta_68;150-FL-1005;/150-FL-1005/B1;co_atta_68;2000;-2650;22900;150;rest;shoe;SHW-100;STD-01;184.1;unresolved;concept: constructeur bevestigt;STD-01: concept, constructeur bevestigt
+S69;sp_co_atta_69;150-FL-1005;/150-FL-1005/B1;co_atta_69;5400;-2650;22900;150;rest;shoe;SHW-100;STD-02;184.1;unresolved;concept: constructeur bevestigt;STD-02: concept, constructeur bevestigt
+S70;sp_co_atta_70;150-FL-1005;/150-FL-1005/B1;co_atta_70;8700;-2650;21900;150;axial_stop;shell_with_t;unresolved;ST-100-L4W;200;unresolved;gekoppeld;
+S71;sp_co_atta_71;150-FL-1005;/150-FL-1005/B1;co_atta_71;8700;-2650;16800;150;guide;clamp;unresolved;ST-100-L3W;200;unresolved;gekoppeld;
+S72;sp_co_atta_72;150-FL-1005;/150-FL-1005/B1;co_atta_72;8700;-2650;12300;150;guide;clamp;unresolved;ST-100-L2W;200;unresolved;gekoppeld;
+S73;sp_co_atta_73;150-FL-1005;/150-FL-1005/B1;co_atta_73;8700;-2650;7800;150;guide;clamp;unresolved;ST-100-L1W;200;unresolved;gekoppeld;
+S74;sp_co_atta_74;150-FL-1005;/150-FL-1005/B1;co_atta_74;9178.6;-2650;4684.1;150;rest;shoe;SHW-100;SEC-01;184.2;unresolved;concept: constructeur bevestigt;SEC-01: concept, constructeur bevestigt
+S75;sp_co_atta_75;150-FL-1005;/150-FL-1005/B1;co_atta_75;13000;-2650;4684.1;150;rest;shoe;SHW-100;PR-100-TL1;184.2;unresolved;gekoppeld;
+S76;sp_co_atta_76;150-FL-1005;/150-FL-1005/B1;co_atta_76;16000;-2650;4684.1;150;guide;shoe;SHW-100;PR-100 liggers;184.2;unresolved;gekoppeld;
+S77;sp_co_atta_77;150-FL-1005;/150-FL-1005/B1;co_atta_77;19000;-2650;4684.1;150;rest;shoe;SHW-100;PR-100-TL2;184.2;unresolved;gekoppeld;
+S78;sp_co_atta_78;150-FL-1005;/150-FL-1005/B1;co_atta_78;22000;-2650;4684.1;150;rest;shoe;SHW-100;PR-100 liggers;184.2;unresolved;gekoppeld;
+S79;sp_co_atta_79;150-FL-1005;/150-FL-1005/B1;co_atta_79;25000;-2650;4684.1;150;guide;shoe;SHW-100;PR-100-TL3;184.2;unresolved;gekoppeld;
+S80;sp_co_atta_80;150-FL-1005;/150-FL-1005/B1;co_atta_80;28000;-2650;4684.1;150;rest;shoe;SHW-100;PR-100 liggers;184.2;unresolved;gekoppeld;
+S81;sp_co_atta_81;150-FL-1005;/150-FL-1005/B1;co_atta_81;31000;-2650;4684.1;150;rest;shoe;SHW-100;PR-100-TL4;184.2;unresolved;gekoppeld;
+S82;sp_co_atta_82;150-FL-1005;/150-FL-1005/B1;co_atta_82;34000;-2650;4684.1;150;guide;shoe;SHW-100;PR-100 liggers;184.2;unresolved;gekoppeld;
+S83;sp_co_atta_83;150-FL-1005;/150-FL-1005/B1;co_atta_83;37000;-2650;4684.1;150;rest;shoe;SHW-100;PR-100-TL5;184.2;unresolved;gekoppeld;
+S84;sp_co_atta_84;150-FL-1005;/150-FL-1005/B1;co_atta_84;40000;-2650;4684.1;150;rest;shoe;SHW-100;PR-100 liggers;184.2;unresolved;gekoppeld;
+S85;sp_co_atta_66;200-BD-1002;/200-BD-1002/B1;co_atta_66;41900;-1550;900;200;rest;shoe;SHW-100;STD-09;209.5;unresolved;concept: constructeur bevestigt;STD-09: concept, constructeur bevestigt
+S86;sp_co_atta_85;200-BD-1002;/200-BD-1002/B1;co_atta_85;40000;-1550;4709.6;200;rest;shoe;SHW-100;PR-100 liggers;209.6;unresolved;gekoppeld;
+S87;sp_co_atta_86;200-BD-1002;/200-BD-1002/B1;co_atta_86;37000;-1550;4709.6;200;rest;shoe;SHW-100;PR-100-TL5;209.6;unresolved;gekoppeld;
+S88;sp_co_atta_87;200-BD-1002;/200-BD-1002/B1;co_atta_87;34000;-1550;4709.6;200;guide;shoe;SHW-100;PR-100 liggers;209.6;unresolved;gekoppeld;
+S89;sp_co_atta_88;200-BD-1002;/200-BD-1002/B1;co_atta_88;31000;-1550;4709.6;200;rest;shoe;SHW-100;PR-100-TL4;209.6;unresolved;gekoppeld;
+S90;sp_co_atta_89;200-BD-1002;/200-BD-1002/B1;co_atta_89;28000;-1550;4709.6;200;rest;shoe;SHW-100;PR-100 liggers;209.6;unresolved;gekoppeld;
+S91;sp_co_atta_90;200-BD-1002;/200-BD-1002/B1;co_atta_90;25000;-1550;4709.6;200;guide;shoe;SHW-100;PR-100-TL3;209.6;unresolved;gekoppeld;
+S92;sp_co_atta_91;200-BD-1002;/200-BD-1002/B1;co_atta_91;22000;-1550;4709.6;200;rest;shoe;SHW-100;PR-100 liggers;209.6;unresolved;gekoppeld;
+S93;sp_co_atta_92;200-BD-1002;/200-BD-1002/B1;co_atta_92;19000;-1550;4709.6;200;rest;shoe;SHW-100;PR-100-TL2;209.6;unresolved;gekoppeld;
+S94;sp_co_atta_93;200-BD-1002;/200-BD-1002/B1;co_atta_93;16000;-1550;4709.6;200;guide;shoe;SHW-100;PR-100 liggers;209.6;unresolved;gekoppeld;
+S95;sp_co_atta_94;200-BD-1002;/200-BD-1002/B1;co_atta_94;13000;-1550;4709.6;200;rest;shoe;SHW-100;PR-100-TL1;209.6;unresolved;gekoppeld;
+S96;sp_co_atta_95;200-BD-1002;/200-BD-1002/B1;co_atta_95;10000;-1550;4709.6;200;rest;shoe;SHW-100;PR-100 liggers;209.6;unresolved;gekoppeld;
+S97;sp_co_atta_96;200-BD-1002;/200-BD-1002/B1;co_atta_96;8700;-1550;7854.8;200;guide;clamp;unresolved;ST-100-L1W;200;unresolved;gekoppeld;
+S98;sp_co_atta_97;200-BD-1002;/200-BD-1002/B1;co_atta_97;8700;-1550;12300;200;guide;clamp;unresolved;ST-100-L2W;200;unresolved;gekoppeld;
+S99;sp_co_atta_98;200-BD-1002;/200-BD-1002/B1;co_atta_98;8700;-1550;17000;200;axial_stop;shell_with_t;unresolved;ST-100-L3W;200;unresolved;gekoppeld;
+S101;sp_co_atta_100;200-BD-1002;/200-BD-1002/B1;co_atta_100;5400;-1550;22200;200;rest;shoe;SHW-100;STD-10;209.5;unresolved;concept: constructeur bevestigt;STD-10: concept, constructeur bevestigt
+S102;sp_co_atta_102;200-BD-1016;/200-BD-1016/B1;co_atta_102;19000;900;4709.6;200;rest;shoe;SHW-100;PR-100-TL2;209.6;unresolved;gekoppeld;
+S103;sp_co_atta_103;200-BD-1016;/200-BD-1016/B1;co_atta_103;22000;900;4709.6;200;rest;shoe;SHW-100;PR-100 liggers;209.6;unresolved;gekoppeld;
+S104;sp_co_atta_104;200-BD-1016;/200-BD-1016/B1;co_atta_104;25000;900;4709.6;200;guide;shoe;SHW-100;PR-100-TL3;209.6;unresolved;gekoppeld;
+S105;sp_co_atta_105;200-BD-1016;/200-BD-1016/B1;co_atta_105;28000;900;4709.6;200;rest;shoe;SHW-100;PR-100 liggers;209.6;unresolved;gekoppeld;
+S106;sp_co_atta_106;200-BD-1016;/200-BD-1016/B1;co_atta_106;31000;900;4709.6;200;rest;shoe;SHW-100;PR-100-TL4;209.6;unresolved;gekoppeld;
+S107;sp_co_atta_107;200-BD-1016;/200-BD-1016/B1;co_atta_107;37000;900;4709.6;200;guide;shoe;SHW-100;PR-100-TL5;209.6;unresolved;gekoppeld;
+S108;sp_co_atta_108;200-BD-1016;/200-BD-1016/B1;co_atta_108;40000;900;4709.6;200;rest;shoe;SHW-100;PR-100 liggers;209.6;unresolved;gekoppeld;
+S109;sp_co_atta_109;200-BD-1016;/200-BD-1016/B1;co_atta_109;41900;900;900;200;rest;shoe;SHW-100;STD-11;209.5;unresolved;concept: constructeur bevestigt;STD-11: concept, constructeur bevestigt
+S111;sp_co_atta_111;200-BD-1112A;/200-BD-1112A/B1;co_atta_111;17500;1500;5818.2;200;rest;shoe;unresolved;PR-100-N2L;218.2;unresolved;gekoppeld;
+S113;sp_co_atta_112;200-BD-1112B;/200-BD-1112B/B1;co_atta_112;20000;1500;5818.2;200;rest;shoe;unresolved;PR-100-N2L;218.2;unresolved;gekoppeld;
+S114;sp_co_atta_110;300-BD-1010;/300-BD-1010/H;co_atta_110;1935;0;910;300;rest;shoe;SHW-100;PST-09;261.9;unresolved;gekoppeld;PST-09: indicatief steunstaal, constructeur toetst (aiiso su)
+S115;sp_co_atta_114;300-BD-1010;/300-BD-1010/H;co_atta_114;6160;0;910;300;rest;shoe;SHW-100;PST-10;261.9;unresolved;gekoppeld;PST-10: indicatief steunstaal, constructeur toetst (aiiso su)
+S116;sp_co_atta_115;300-BD-1010;/300-BD-1010/H;co_atta_115;12320;0;910;300;guide;shoe;SHW-100;PST-11;261.9;unresolved;gekoppeld;PST-11: indicatief steunstaal, constructeur toetst (aiiso su)
+S117;sp_co_atta_116;300-BD-1010;/300-BD-1010/H;co_atta_116;18480;0;910;300;rest;shoe;SHW-100;PST-12;261.9;unresolved;concept: constructeur bevestigt;PST-12: concept
+S118;sp_co_atta_117;300-BD-1010;/300-BD-1010/H;co_atta_117;24640;0;910;300;rest;shoe;SHW-100;PST-13;261.9;unresolved;concept: constructeur bevestigt;PST-13: concept
+S119;sp_co_atta_119;300-BD-1010;/300-BD-1010/H;co_atta_119;4205.9;0;910;300;rest;shoe;SHW-100;PST-14;261.9;unresolved;gekoppeld;PST-14: indicatief steunstaal, constructeur toetst (aiiso su)
+S120;sp_co_atta_120;300-BD-1010;/300-BD-1010/P-1002A;co_atta_120;23500;1406.9;910;150;rest;shoe;SHW-100;PST-15;184.1;unresolved;gekoppeld;PST-15: indicatief steunstaal, constructeur toetst (aiiso su)
+S121;sp_co_atta_121;300-BD-1010;/300-BD-1010/P-1002B;co_atta_121;26000;1406.9;910;150;rest;shoe;SHW-100;PST-16;184.1;unresolved;gekoppeld;PST-16: indicatief steunstaal, constructeur toetst (aiiso su)
+S122;sp_co_atta_122;300-BD-1010;/300-BD-1010/P-1003;co_atta_122;29500;1368.8;910;100;rest;shoe;SHW-100;PST-17;157.2;unresolved;gekoppeld;PST-17: indicatief steunstaal, constructeur toetst (aiiso su)
+S123;sp_co_atta_123;50-BD-1011;/50-BD-1011/B1;co_atta_123;0;-1676;600;50;rest;shoe;SHW-100;PST-18;130.2;unresolved;gekoppeld;PST-18: indicatief steunstaal, constructeur toetst (aiiso su)
+S124;sp_co_atta_124;50-BD-1011;/50-BD-1011/B1;co_atta_124;0;-4266.7;600;50;rest;shoe;SHW-100;PST-19;130.2;unresolved;gekoppeld;PST-19: indicatief steunstaal, constructeur toetst (aiiso su)
+S125;sp_co_atta_125;50-BD-1011;/50-BD-1011/B1;co_atta_125;0;-7033.3;600;50;rest;shoe;SHW-100;PST-20;130.2;unresolved;gekoppeld;PST-20: indicatief steunstaal, constructeur toetst (aiiso su)
+S126;sp_co_atta_126;50-BD-1011;/50-BD-1011/B1;co_atta_126;0;-2676;600;50;rest;shoe;SHW-100;PST-21;130.2;unresolved;gekoppeld;PST-21: indicatief steunstaal, constructeur toetst (aiiso su)
+S128;sp_co_atta_128;50-BD-1123A;/50-BD-1123A/B1;co_atta_128;25000;2920;3570;50;guide;clamp;unresolved;PL-1002 liggers;165;unresolved;gekoppeld;PL-1002 liggers: indicatief steunstaal, constructeur toetst (aiiso su)
+S130;sp_co_atta_130;50-BD-1123A;/50-BD-1123A/B1;co_atta_130;25000;1535;6300;50;rest;shoe;SHW-100;STD-12;130.2;unresolved;concept: constructeur bevestigt;STD-12: concept, constructeur bevestigt
+S132;sp_co_atta_129;50-BD-1123B;/50-BD-1123B/B1;co_atta_129;27100;2920;3570;50;guide;clamp;unresolved;PL-1002 liggers;165;unresolved;gekoppeld;PL-1002 liggers: indicatief steunstaal, constructeur toetst (aiiso su)
+S134;sp_co_atta_132;50-BD-1123B;/50-BD-1123B/B1;co_atta_132;27100;1535;6300;50;rest;shoe;SHW-100;PST-01;130.2;unresolved;concept: constructeur bevestigt;PST-01: concept
+S136;sp_co_atta_131;50-BD-1133;/50-BD-1133/B1;co_atta_131;28300;2920;3570;50;guide;clamp;unresolved;PL-1002 liggers;165;unresolved;gekoppeld;PL-1002 liggers: indicatief steunstaal, constructeur toetst (aiiso su)
+S138;sp_co_atta_135;50-BD-1133;/50-BD-1133/B1;co_atta_135;28300;1535;6300;50;rest;shoe;SHW-100;PST-01;130.2;unresolved;concept: constructeur bevestigt;PST-01: concept
+S139;sp_co_atta_127;80-BD-1030;/80-BD-1030/B1;co_atta_127;29500;1464.1;5800;80;rest;shoe;SHW-100;SL-01;144.4;unresolved;concept: constructeur bevestigt;SL-01: concept
+S141;sp_co_atta_137;80-BD-1030;/80-BD-1030/B1;co_atta_137;28000;-450;4644.4;80;rest;shoe;SHW-100;PR-100 liggers;144.4;unresolved;gekoppeld;
+S142;sp_co_atta_139;80-BD-1030;/80-BD-1030/B1;co_atta_139;25000;-450;4644.4;80;rest;shoe;SHW-100;PR-100-TL3;144.4;unresolved;gekoppeld;
+S143;sp_co_atta_140;80-BD-1030;/80-BD-1030/B1;co_atta_140;22000;-450;4644.4;80;guide;shoe;SHW-100;PR-100 liggers;144.4;unresolved;gekoppeld;
+S144;sp_co_atta_141;80-BD-1030;/80-BD-1030/B1;co_atta_141;19000;-450;4644.4;80;rest;shoe;SHW-100;PR-100-TL2;144.4;unresolved;gekoppeld;
+S145;sp_co_atta_142;80-BD-1030;/80-BD-1030/B1;co_atta_142;16000;-450;4644.4;80;rest;shoe;SHW-100;PR-100 liggers;144.4;unresolved;gekoppeld;
+S146;sp_co_atta_143;80-BD-1030;/80-BD-1030/B1;co_atta_143;13000;-450;4644.4;80;guide;shoe;SHW-100;PR-100-TL1;144.4;unresolved;gekoppeld;
+S147;sp_co_atta_144;80-BD-1030;/80-BD-1030/B1;co_atta_144;10000;-450;4644.4;80;rest;shoe;SHW-100;PR-100 liggers;144.4;unresolved;gekoppeld;
+S148;sp_co_atta_145;80-BD-1030;/80-BD-1030/B1;co_atta_145;8914;-450;4644.4;80;rest;shoe;SHW-100;PST-22;144.4;unresolved;gekoppeld;PST-22: indicatief steunstaal, constructeur toetst (aiiso su)
+S149;sp_co_atta_146;80-BD-1030;/80-BD-1030/B1;co_atta_146;8700;-450;10496.3;80;guide;clamp;unresolved;SEC-02;150;unresolved;concept: constructeur bevestigt;SEC-02: concept, constructeur bevestigt
+S150;sp_co_atta_147;80-BD-1030;/80-BD-1030/B1;co_atta_147;8700;-450;16286.5;80;guide;clamp;unresolved;SEC-03;150;unresolved;concept: constructeur bevestigt;SEC-03: concept, constructeur bevestigt
+S151;sp_co_atta_148;80-BD-1030;/80-BD-1030/B1;co_atta_148;5400;-450;22200;80;rest;shoe;SHW-100;STD-13;144.4;unresolved;concept: constructeur bevestigt;STD-13: concept, constructeur bevestigt
+S155;sp_co_atta_154;80-BD-1113A;/80-BD-1113A/B1;co_atta_154;19000;1535;6300;80;rest;shoe;SHW-100;STD-14;144.4;unresolved;concept: constructeur bevestigt;STD-14: concept, constructeur bevestigt
+S159;sp_co_atta_156;80-BD-1113B;/80-BD-1113B/B1;co_atta_156;21500;1535;6300;80;rest;shoe;SHW-100;STD-15;144.4;unresolved;concept: constructeur bevestigt;STD-15: concept, constructeur bevestigt
+S160;sp_co_atta_133;100-BD-1001;/100-BD-1001/B1;co_atta_133;41200;-1000;4213.8;100;axial_stop;shell_with_t;unresolved;PST-23;117.2;unresolved;concept: constructeur bevestigt;PST-23: concept, constructeur bevestigt
+S161;sp_co_atta_152;100-BD-1003;/100-BD-1003/B1;co_atta_152;41200;-2100;4385.1;100;axial_stop;shell_with_t;unresolved;PST-24;117.2;unresolved;concept: constructeur bevestigt;PST-24: concept, constructeur bevestigt
+S162;sp_co_atta_153;100-BD-1026;/100-BD-1026/B1;co_atta_153;41200;400;4385.1;100;axial_stop;shell_with_t;unresolved;PST-25;117.2;unresolved;concept: constructeur bevestigt;PST-25: concept, constructeur bevestigt
+S163;sp_co_atta_157;200-BD-1016;/200-BD-1016/B1;co_atta_157;41200;900;4039.4;200;axial_stop;shell_with_t;unresolved;PST-26;169.5;unresolved;concept: constructeur bevestigt;PST-26: concept, constructeur bevestigt
+S164;sp_co_atta_158;100-BD-1020;/100-BD-1020/B1;co_atta_158;24640;-50;4657.1;100;rest;shoe;SHW-100;PST-13;157.2;unresolved;concept: constructeur bevestigt;PST-13: concept
+S165;sp_co_atta_164;100-BD-1020;/100-BD-1020/B1;co_atta_164;18480;-50;4657.1;100;rest;shoe;SHW-100;PST-12;157.2;unresolved;concept: constructeur bevestigt;PST-12: concept
+S166;sp_co_atta_166;150-FL-1005;/150-FL-1005/B1;co_atta_166;1200;1752.4;22900;150;rest;shoe;SHW-100;PST-27;184.1;unresolved;concept: constructeur bevestigt;PST-27: concept
+S167;sp_co_atta_167;150-FL-1005;/150-FL-1005/B2;co_atta_167;480.9;1200;22900;150;rest;shoe;SHW-100;PST-27;184.1;unresolved;concept: constructeur bevestigt;PST-27: concept

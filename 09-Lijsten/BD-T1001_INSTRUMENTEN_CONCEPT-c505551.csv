@@ -1,0 +1,48 @@
+tag;function;system;loop;location;line;dn;service;pid_sheet;fail_position;setpoint;in_3d;estimated
+LT-1001;LT;field;unresolved;nozzle T-1001/N5;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;no;no
+LI-1001;LI;dcs;unresolved;none;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;n.v.t.;no
+LZT-1002;LZT;field;unresolved;nozzle T-1001/N6;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;no;no
+LZAHH-1002;LZAHH;sis;unresolved;none;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;n.v.t.;no
+LZALL-1002;LZALL;sis;unresolved;none;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;n.v.t.;no
+PT-1001;PT;field;unresolved;nozzle T-1001/N9A;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;no;no
+PIC-1001;PIC;dcs;unresolved;none;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;n.v.t.;no
+PZT-1002;PZT;field;unresolved;nozzle T-1001/N9B;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;no;no
+PZAHH-1002;PZAHH;sis;unresolved;none;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;n.v.t.;no
+TT-1001;TT;field;unresolved;equipment T-1001;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;no;no
+TI-1001;TI;dcs;unresolved;none;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;n.v.t.;no
+FT-1001;FT;field;unresolved;item FE-1001;100-BD-1001;100;butadieen;unresolved;unresolved;unresolved;no;no
+FQI-1001;FQI;dcs;unresolved;none;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;n.v.t.;no
+PT-1003;PT;field;unresolved;"line 200-BD-1002; near XZV-1003";200-BD-1002;200;butadieen;unresolved;unresolved;unresolved;no;no
+PI-1003;PI;dcs;unresolved;none;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;n.v.t.;no
+PT-1004;PT;field;unresolved;"line 100-BD-1003; near XZV-1004";100-BD-1003;100;butadieen damp;unresolved;unresolved;unresolved;no;no
+PI-1004;PI;dcs;unresolved;none;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;n.v.t.;no
+AT-1005;AT;field;unresolved;"line 100-BD-1003; near XZV-1004";100-BD-1003;100;butadieen damp;unresolved;unresolved;unresolved;no;no
+AI-1005;AI;dcs;unresolved;none;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;n.v.t.;no
+FT-1117;FT;field;unresolved;item FE-1117;200-BD-1016;200;butadieen;unresolved;unresolved;unresolved;no;no
+FQI-1117;FQI;dcs;unresolved;none;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;n.v.t.;no
+FT-1127;FT;field;unresolved;item FE-1127;100-BD-1026;100;butadieen;unresolved;unresolved;unresolved;no;no
+FQIS-1127;FQIS;dcs;unresolved;none;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;n.v.t.;no
+AZT-1011;AZT;field;unresolved;equipment T-1001;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;no;no
+AZAHH-1011;AZAHH;sis;unresolved;none;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;n.v.t.;no
+BZT-1012;BZT;field;unresolved;equipment T-1001;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;no;no
+HZS-1001;HZS;sis;unresolved;none;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;n.v.t.;no
+FT-1113A;FT;field;loop-1113A;item FE-1113A;200-BD-1112A;200;butadieen;unresolved;unresolved;unresolved;no;no
+FIC-1113A;FIC;dcs;loop-1113A;none;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;n.v.t.;no
+PALL-1114A;PALL;dcs;unresolved;equipment P-1001A;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;no;no
+HS-1115A;HS;dcs;unresolved;equipment P-1001A;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;no;no
+FT-1113B;FT;field;loop-1113B;item FE-1113B;200-BD-1112B;200;butadieen;unresolved;unresolved;unresolved;no;no
+FIC-1113B;FIC;dcs;loop-1113B;none;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;n.v.t.;no
+PALL-1114B;PALL;dcs;unresolved;equipment P-1001B;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;no;no
+HS-1115B;HS;dcs;unresolved;equipment P-1001B;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;no;no
+FT-1123A;FT;field;loop-1123A;item FE-1123A;100-BD-1122A;100;butadieen;unresolved;unresolved;unresolved;no;no
+FIC-1123A;FIC;dcs;loop-1123A;none;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;n.v.t.;no
+PALL-1124A;PALL;dcs;unresolved;equipment P-1002A;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;no;no
+HS-1125A;HS;dcs;unresolved;equipment P-1002A;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;no;no
+FT-1123B;FT;field;loop-1123B;item FE-1123B;100-BD-1122B;100;butadieen;unresolved;unresolved;unresolved;no;no
+FIC-1123B;FIC;dcs;loop-1123B;none;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;n.v.t.;no
+PALL-1124B;PALL;dcs;unresolved;equipment P-1002B;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;no;no
+HS-1125B;HS;dcs;unresolved;equipment P-1002B;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;no;no
+FT-1133;FT;field;loop-1133;item FE-1133;80-BD-1030;80;butadieen;unresolved;unresolved;unresolved;no;no
+FIC-1133;FIC;dcs;loop-1133;none;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;n.v.t.;no
+PALL-1134;PALL;dcs;unresolved;equipment P-1003;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;no;no
+HS-1135;HS;dcs;unresolved;equipment P-1003;unresolved;unresolved;unresolved;unresolved;unresolved;unresolved;no;no

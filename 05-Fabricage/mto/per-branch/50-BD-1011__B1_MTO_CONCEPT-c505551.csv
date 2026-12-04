@@ -1,0 +1,24 @@
+# aiiso-mto=0.25.0
+# branch=/50-BD-1011/B1
+# spec=STD-ASME-CL300-CS
+# revision=c5055514cc0e9d5fd6e9f8f9d1359c2b87bfc9fc
+# catalogue=asme
+# catalogue_version=0.1.5
+# exporter_version=plant_core.mto 0.25.0
+# catalogue_sha256=1f220ad985ca05570dcec4f4b15a745eecac20d2ed58160be0fe279d16f55845
+# layout=rows
+# bolt_rules=nut_height=1.0xd; nuts_per_bolt=2; protrusion=3.0xp; protrusion_min=3.0mm; protrusion_unknown=5.0mm; length_step=metric:5.0mm,inch:6.35mm; bolt_table=table; table_protrusion=1.0xp; flange_end_types=FL; flange_bolting=0; flange_thickness_mm=0; nozzle_flange_mm=0
+# cl_rules=bend=ip; reducer_bore=large; ip_tolerance=0.5mm
+# qualification=maatvoering uit de normcatalogus, niet geverifieerd; 7 varianten wijken af van de normtekst; materiaal en aansluitingen deels onbekend; praktijkwaarden indicatief; geen gekwalificeerde buisklasse (de klant valideert)
+kind,spec_item,family,bore,variant,description,modelled,modelled_unit,modelled_status,fabrication,fabrication_unit,fabrication_status,procurement,procurement_unit,procurement_status,status,reason,refs,length_mm,length_status
+component,ASME-ATTA-DN50,ATTA,50.0,ASME-ATTA-DN50,"ATTA ASME-ATTA-DN50 DN50 BW; support rest, hardware shoe, standard SHW-100",4.0,pcs,computed,4.0,pcs,computed,4.0,pcs,computed,resolved,,co_atta_123;co_atta_126;co_atta_124;co_atta_125,,
+component,EL90LR-NPS2-STD-WPB,ELBO,50.0,EL90LR-NPS2-STD-WPB,ELBO EL90LR-NPS2-STD-WPB DN50 BW,1.0,pcs,computed,1.0,pcs,computed,1.0,pcs,computed,resolved,,co_50bd1011_b1_e1,,
+component,FLAN-WN-NPS2-CL300-RF-A105,FLAN,50.0,FLAN-WN-NPS2-CL300-RF-A105,FLAN FLAN-WN-NPS2-CL300-RF-A105 DN50 FL-CL300-RF,6.0,pcs,computed,6.0,pcs,computed,6.0,pcs,computed,resolved,,co_50bd1011_b1_fl1;co_50bd1011_valvballnpsclrf1-fl-in;co_50bd1011_valvballnpsclrf1-fl-out;co_50bd1011_valvballnpsclrf2-fl-in;co_50bd1011_valvballnpsclrf2-fl-out;co_50bd1011_pfl1,,
+component,GASK-SPIRAL-CGI-NPS2-CL300-FREE,GASK,50.0,GASK-SPIRAL-CGI-NPS2-CL300-FREE,GASK GASK-SPIRAL-CGI-NPS2-CL300-FREE DN50 FL-CL300-RF,6.0,pcs,computed,6.0,pcs,computed,6.0,pcs,computed,resolved,,co_50bd1011_b1_ga1;co_50bd1011_valvballnpsclrf1-ga-in;co_50bd1011_valvballnpsclrf1-ga-out;co_50bd1011_valvballnpsclrf2-ga-in;co_50bd1011_valvballnpsclrf2-ga-out;co_50bd1011_pga1,,
+component,VALV-BALL-NPS2-CL300-RF,VALV,50.0,VALV-BALL-NPS2-CL300-RF,VALV VALV-BALL-NPS2-CL300-RF DN50 FL-CL300-RF,2.0,pcs,computed,2.0,pcs,computed,2.0,pcs,computed,resolved,,co_50bd1011_valvballnpsclrf1;co_50bd1011_valvballnpsclrf2,,
+tube,PIPE-NPS2-SCHSTD-A106B,TUBE,50.0,PIPE-NPS2-SCHSTD-A106B,TUBE PIPE-NPS2-SCHSTD-A106B DN50,9869.33,mm,computed,9869.33,mm,computed,,mm,not-run,resolved,,co_50bd1011_b1_fl1/p1->co_50bd1011_valvballnpsclrf1-fl-in/p1;co_50bd1011_valvballnpsclrf1-fl-out/p1->co_50bd1011_b1_e1/p1;co_50bd1011_b1_e1/p2->co_atta_123/p1;co_atta_123/p2->co_atta_126/p1;co_atta_126/p2->co_50bd1011_valvballnpsclrf2-fl-in/p1;co_50bd1011_valvballnpsclrf2-fl-out/p1->co_atta_124/p1;co_atta_124/p2->co_atta_125/p1;co_atta_125/p2->co_50bd1011_pfl1/p1,,
+bolt,,BOLT,50.0,FLAN-WN-NPS2-CL300-RF-A105,"BOLT 5/8"" x ? mm DN50 (8 per verbinding, uit FLAN-WN-NPS2-CL300-RF-A105)",8.0,pcs,computed,8.0,pcs,computed,8.0,pcs,computed,resolved,,head|co_50bd1011_b1_fl1,,unresolved
+bolt,,BOLT,50.0,FLAN-WN-NPS2-CL300-RF-A105,"BOLT 5/8"" x 90 mm DN50 (8 per verbinding, uit FLAN-WN-NPS2-CL300-RF-A105)",32.0,pcs,computed,32.0,pcs,computed,32.0,pcs,computed,resolved,,co_50bd1011_valvballnpsclrf1-fl-in|co_50bd1011_valvballnpsclrf1;co_50bd1011_valvballnpsclrf1|co_50bd1011_valvballnpsclrf1-fl-out;co_50bd1011_valvballnpsclrf2-fl-in|co_50bd1011_valvballnpsclrf2;co_50bd1011_valvballnpsclrf2|co_50bd1011_valvballnpsclrf2-fl-out,90.0,computed
+bolt,,BOLT,50.0,unresolved,BOLT ? DN50 (co_50bd1011_pfl1|tail),,pcs,unresolved,,pcs,unresolved,,pcs,unresolved,unresolved,tail is open: tegenflens onbekend,co_50bd1011_pfl1|tail,,unresolved
+nut,,NUT,50.0,FLAN-WN-NPS2-CL300-RF-A105,"NUT 5/8"" DN50 (2 per bout, uit FLAN-WN-NPS2-CL300-RF-A105)",80.0,pcs,computed,80.0,pcs,computed,80.0,pcs,computed,resolved,,head|co_50bd1011_b1_fl1;co_50bd1011_valvballnpsclrf1-fl-in|co_50bd1011_valvballnpsclrf1;co_50bd1011_valvballnpsclrf1|co_50bd1011_valvballnpsclrf1-fl-out;co_50bd1011_valvballnpsclrf2-fl-in|co_50bd1011_valvballnpsclrf2;co_50bd1011_valvballnpsclrf2|co_50bd1011_valvballnpsclrf2-fl-out,,
+nut,,NUT,50.0,unresolved,NUT ? DN50 (co_50bd1011_pfl1|tail),,pcs,unresolved,,pcs,unresolved,,pcs,unresolved,unresolved,tail is open: tegenflens onbekend,co_50bd1011_pfl1|tail,,

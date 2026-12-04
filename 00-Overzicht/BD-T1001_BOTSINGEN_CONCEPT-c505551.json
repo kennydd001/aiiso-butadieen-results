@@ -1,0 +1,101 @@
+{
+  "branches": 52,
+  "clash_version": "0.3.1",
+  "clashes": [],
+  "clearance_mm": 50.0,
+  "clearance_source": {
+    "profile": {
+      "rules_profile": null,
+      "ruleset_dirs": [],
+      "sha256": {},
+      "source": "default"
+    },
+    "provenance": {
+      "clearance": [
+        {
+          "by": [],
+          "key": {},
+          "layer": "base",
+          "note": "",
+          "origin": "aiiso-topology@0.78.0",
+          "param": "clearance",
+          "provenance": "workflows/demo_m2.py CLEARANCE_MM: demo-aanname, geen normwaarde",
+          "query": {},
+          "reason": "",
+          "refused": [],
+          "trail": [
+            "norm aiiso-topology@0.78.0: 50 (basis)"
+          ],
+          "unit": "mm",
+          "value": 50.0
+        }
+      ]
+    },
+    "rule": "D-CLASH",
+    "rule_version": "0.11.0",
+    "source": "rule",
+    "status": "resolved",
+    "unit": "mm",
+    "value": 50.0,
+    "version": "0.4.0"
+  },
+  "context": {
+    "adopted": [],
+    "areas": [],
+    "branches": 0,
+    "check": "V-CLASH-CONTEXT",
+    "clashes": [],
+    "clearance_mm": 50.0,
+    "connections": [],
+    "counts": {
+      "accepted": 0,
+      "clashes": 0,
+      "failed": 0,
+      "inconclusive": 0,
+      "tight": 0
+    },
+    "reason": "geen contextgebied om tegen te toetsen (context.json leeg of niets beschikbaar)",
+    "stale_reviews": [],
+    "status": "passed",
+    "unchecked": [],
+    "unresolved": [],
+    "version": "0.1.0"
+  },
+  "counts": {
+    "accepted": 0,
+    "clashes": 0,
+    "failed": 0,
+    "inconclusive": 0,
+    "tight": 0
+  },
+  "insulation_invalid": {},
+  "jackets_unchecked": {},
+  "message": "geen botsing in 52 branch(es), ook niet met de 255 structuren (vrije ruimte 50 mm)",
+  "ok": true,
+  "overview_version": "0.4.0",
+  "reach_mm": 3000.0,
+  "stale": [],
+  "stale_reviews": [],
+  "status": "passed",
+  "structures": {
+    "check": "V-CLASH-STRUCT",
+    "clashes": [],
+    "clearance_mm": 50.0,
+    "counts": {
+      "accepted": 0,
+      "clashes": 0,
+      "failed": 0,
+      "inconclusive": 0,
+      "tight": 0
+    },
+    "stale_reviews": [],
+    "status": "passed",
+    "structures": 255,
+    "unchecked": [],
+    "unresolved": [],
+    "version": "0.3.0"
+  },
+  "unchecked": [],
+  "unresolved": [],
+  "verb": "clashes"
+}

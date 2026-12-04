@@ -1,0 +1,14 @@
+{
+  "handover_version": "0.4.0",
+  "head": "c5055514cc0e9d5fd6e9f8f9d1359c2b87bfc9fc",
+  "kind": "aiiso-handover-release",
+  "release": null,
+  "revision": "c5055514cc0e9d5fd6e9f8f9d1359c2b87bfc9fc",
+  "revision_token": "CONCEPT-c505551",
+  "rule": "vrijgegeven alleen op een uitgiftelabel met letter op HEAD, model schoon, poort geslaagd of zonder poort met reden en goedkeurder, geen aannames in de lijnlijst; gelezen, niet opnieuw gedraaid",
+  "status": "concept",
+  "status_reasons": [
+    "HEAD draagt geen uitgiftelabel met letter van dit project",
+    "de lijnlijst heeft 209 aanname(s) (demo): een demo-uitgifte, geen vrijgave"
+  ]
+}

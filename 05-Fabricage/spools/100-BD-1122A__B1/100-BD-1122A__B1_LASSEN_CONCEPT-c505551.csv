@@ -1,0 +1,16 @@
+weld,spool,kind,ref
+W1,S1,shop,co_100bd1122a_b1_fl1/p1
+W2,S1,shop,co_100bd1122a_asmeinstorificebcldn1/p1
+W3,S1,shop,co_100bd1122a_asmeinstorificebcldn1/p2
+W4,S1,shop,co_100bd1122a_b1_t/p1
+W5,S1,shop,co_100bd1122a_b1_t/p2
+W6,S1,shop,co_100bd1122a_valvchecknpsclrf1-fl-in/p1
+W7,S2,shop,co_100bd1122a_valvchecknpsclrf1-fl-out/p1
+W8,S2,shop,co_100bd1122a_valvballnpsclrf1-fl-in/p1
+W9,S3,shop,co_100bd1122a_valvballnpsclrf1-fl-out/p1
+W10,S3,shop,co_100bd1122a_b1_e1/p1
+W11,S3,shop,co_100bd1122a_b1_e1/p2
+W12,S3,shop,co_100bd1122a_tee1/p1
+W13,S3,shop,co_100bd1122a_b1_e2/p1
+W14,S3,shop,co_100bd1122a_b1_e2/p2
+W15,S3,shop,tail

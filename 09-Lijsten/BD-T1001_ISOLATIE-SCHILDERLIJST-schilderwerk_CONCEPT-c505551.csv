@@ -1,0 +1,33 @@
+# aiiso-lists="insulation-paint"
+# sheet="paint"
+# version="0.1.0"
+# status="concept"
+# project="Butadieenopslag T-1001"
+# project_id="BD-T1001"
+# language="nl"
+# revision="c5055514cc0e9d5fd6e9f8f9d1359c2b87bfc9fc"
+# catalogue_version="0.1.5"
+# catalogue_sha256="1f220ad985ca05570dcec4f4b15a745eecac20d2ed58160be0fe279d16f55845"
+# exporter_version="0.1.0"
+# linelist="ok"
+# pid="ok"
+Lijn,Gebied,Spec,Materiaalgroep,Bedrijfstemperatuur (°C),Ontwerptemperatuur max (°C),Ontwerptemperatuur min (°C),Geïsoleerd,Verfsysteem,Rechte buis (m),Buisoppervlak (m²),Bochten,T-stukken,Verlopen,Kleppen,Flenzen,Voorbehandeling (ISO 8501-1),Verfopbouw en laagdikte (ISO 12944),Kleur en leidingcodering,Open punten
+/100-BD-1001,unresolved,STD-ASME-CL300-CS,CS,20,55,-10,nee,unresolved,61.791,22.161,5,0,0,5,9,unresolved,unresolved,unresolved,geen verfsysteem in de lijnlijst
+/100-BD-1003,unresolved,STD-ASME-CL300-CS,CS,20,55,-10,nee,unresolved,67.518,24.217,5,0,0,4,7,unresolved,unresolved,unresolved,geen verfsysteem in de lijnlijst
+/100-BD-1020,unresolved,STD-ASME-CL300-CS,CS,20,55,-10,nee,unresolved,44.845,16.048,3,5,0,4,8,unresolved,unresolved,unresolved,geen verfsysteem in de lijnlijst
+/100-BD-1026,unresolved,STD-ASME-CL300-CS,CS,20,55,-10,nee,unresolved,23.93,8.538,2,2,0,4,6,unresolved,unresolved,unresolved,geen verfsysteem in de lijnlijst
+/100-BD-1122A,unresolved,STD-ASME-CL300-CS,CS,20,55,-10,nee,unresolved,6.123,2.171,2,1,0,3,6,unresolved,unresolved,unresolved,geen verfsysteem in de lijnlijst
+/100-BD-1122B,unresolved,STD-ASME-CL300-CS,CS,20,55,-10,nee,unresolved,6.123,2.171,2,1,0,3,6,unresolved,unresolved,unresolved,geen verfsysteem in de lijnlijst
+/150-FL-1005,unresolved,STD-ASME-CL150-CS,CS,20,55,-10,nee,unresolved,69.367,36.582,3,1,2,6,13,unresolved,unresolved,unresolved,geen verfsysteem in de lijnlijst
+/200-BD-1002,unresolved,STD-ASME-CL300-CS,CS,20,55,-10,nee,unresolved,60.703,41.718,5,0,0,5,7,unresolved,unresolved,unresolved,geen verfsysteem in de lijnlijst
+/200-BD-1016,unresolved,STD-ASME-CL300-CS,CS,20,55,-10,nee,unresolved,28.528,19.513,2,2,0,4,6,unresolved,unresolved,unresolved,geen verfsysteem in de lijnlijst
+/200-BD-1112A,unresolved,STD-ASME-CL300-CS,CS,20,55,-10,nee,unresolved,3.89,2.617,2,1,1,3,6,unresolved,unresolved,unresolved,geen verfsysteem in de lijnlijst
+/200-BD-1112B,unresolved,STD-ASME-CL300-CS,CS,20,55,-10,nee,unresolved,3.89,2.617,2,1,1,3,6,unresolved,unresolved,unresolved,geen verfsysteem in de lijnlijst
+/300-BD-1010,unresolved,STD-ASME-CL300-CS,CS,20,55,-10,nee,unresolved,33.451,31.695,1,5,8,8,22,unresolved,unresolved,unresolved,geen verfsysteem in de lijnlijst
+/50-BD-1011,unresolved,STD-ASME-CL300-CS,CS,20,55,-10,nee,unresolved,9.869,1.87,1,0,0,2,6,unresolved,unresolved,unresolved,geen verfsysteem in de lijnlijst
+/50-BD-1123A,unresolved,STD-ASME-CL300-CS,CS,20,55,-10,nee,unresolved,8.027,1.511,3,0,0,4,5,unresolved,unresolved,unresolved,geen verfsysteem in de lijnlijst
+/50-BD-1123B,unresolved,STD-ASME-CL300-CS,CS,20,55,-10,nee,unresolved,7.627,1.435,3,0,0,4,5,unresolved,unresolved,unresolved,geen verfsysteem in de lijnlijst
+/50-BD-1133,unresolved,STD-ASME-CL300-CS,CS,20,55,-10,nee,unresolved,7.74,1.456,3,0,0,4,5,unresolved,unresolved,unresolved,geen verfsysteem in de lijnlijst
+/80-BD-1030,unresolved,STD-ASME-CL300-CS,CS,20,55,-10,nee,unresolved,53.797,14.966,6,1,1,6,11,unresolved,unresolved,unresolved,geen verfsysteem in de lijnlijst
+/80-BD-1113A,unresolved,STD-ASME-CL300-CS,CS,20,55,-10,nee,unresolved,7.148,1.977,3,0,1,4,7,unresolved,unresolved,unresolved,geen verfsysteem in de lijnlijst
+/80-BD-1113B,unresolved,STD-ASME-CL300-CS,CS,20,55,-10,nee,unresolved,7.148,1.977,3,0,1,4,7,unresolved,unresolved,unresolved,geen verfsysteem in de lijnlijst

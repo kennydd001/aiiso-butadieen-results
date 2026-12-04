@@ -1,0 +1,5 @@
+piece,spool,length_mm,bore,item,from,to
+S1-P1,S1,950.6,50,PIPE-NPS2-SCHSTD-A106B,co_50bd1011_b1_fl1/p1,co_50bd1011_valvballnpsclrf1-fl-in/p1
+S2-P1,S2,1134.1,50,PIPE-NPS2-SCHSTD-A106B,co_50bd1011_valvballnpsclrf1-fl-out/p1,co_50bd1011_b1_e1/p1
+S2-P2,S2,1200.0,50,PIPE-NPS2-SCHSTD-A106B,co_50bd1011_b1_e1/p2,co_50bd1011_valvballnpsclrf2-fl-in/p1
+S3-P1,S3,6584.7,50,PIPE-NPS2-SCHSTD-A106B,co_50bd1011_valvballnpsclrf2-fl-out/p1,co_50bd1011_pfl1/p1

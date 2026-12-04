@@ -1,0 +1,37 @@
+# aiiso-lists="equipment"
+# sheet="nozzles"
+# version="0.1.0"
+# status="concept"
+# project="Butadieenopslag T-1001"
+# project_id="BD-T1001"
+# language="nl"
+# revision="c5055514cc0e9d5fd6e9f8f9d1359c2b87bfc9fc"
+# catalogue_version="0.1.5"
+# catalogue_sha256="1f220ad985ca05570dcec4f4b15a745eecac20d2ed58160be0fe279d16f55845"
+# exporter_version="0.1.0"
+# linelist="ok"
+# pid="ok"
+Equipment,Nozzle,Id,Rol,DN,Drukklasse,Aansluiting,Flens,X (mm),Y (mm),Z (mm),X t.o.v. oorsprong (mm),Y t.o.v. oorsprong (mm),Z t.o.v. oorsprong (mm),Richting,As,Aangesloten branch,Aangesloten lijn,Open punten
+P-1001A,N1,nz_p1001a_n1,suction,200,CL300,FL-CL300-RF,FLAN-WN-NPS8-CL300-RF (ASME B16.5 WN (lasflens) CL300 DN200: variant FLAN-WN-NPS8-CL300-RF van de catalogus van het project (asme); tables/b16_5_cl300.json#FLAN-WN-NPS8-CL300-RF),17500,2400,962,0,-1125,560,"0, -1, 0",'-Y,/300-BD-1010/P-1001A,/300-BD-1010,
+P-1001A,N2,nz_p1001a_n2,discharge,150,CL300,FL-CL300-RF,FLAN-WN-NPS6-CL300-RF (ASME B16.5 WN (lasflens) CL300 DN150: variant FLAN-WN-NPS6-CL300-RF van de catalogus van het project (asme); tables/b16_5_cl300.json#FLAN-WN-NPS6-CL300-RF),17500,2920,1412,0,-605,1010,"0, 0, 1",'+Z,/200-BD-1112A/B1,/200-BD-1112A,
+P-1001B,N1,nz_p1001b_n1,suction,200,CL300,FL-CL300-RF,FLAN-WN-NPS8-CL300-RF (ASME B16.5 WN (lasflens) CL300 DN200: variant FLAN-WN-NPS8-CL300-RF van de catalogus van het project (asme); tables/b16_5_cl300.json#FLAN-WN-NPS8-CL300-RF),20000,2400,962,0,-1125,560,"0, -1, 0",'-Y,/300-BD-1010/P-1001B,/300-BD-1010,
+P-1001B,N2,nz_p1001b_n2,discharge,150,CL300,FL-CL300-RF,FLAN-WN-NPS6-CL300-RF (ASME B16.5 WN (lasflens) CL300 DN150: variant FLAN-WN-NPS6-CL300-RF van de catalogus van het project (asme); tables/b16_5_cl300.json#FLAN-WN-NPS6-CL300-RF),20000,2920,1412,0,-605,1010,"0, 0, 1",'+Z,/200-BD-1112B/B1,/200-BD-1112B,
+P-1002A,N1,nz_p1002a_n1,suction,125,CL300,FL-CL300-RF,FLAN-WN-NPS5-CL300-RF (ASME B16.5 WN (lasflens) CL300 DN125: variant FLAN-WN-NPS5-CL300-RF van de catalogus van het project (asme); tables/b16_5_cl300.json#FLAN-WN-NPS5-CL300-RF),23500,2570,923,0,-780,380,"0, -1, 0",'-Y,/300-BD-1010/P-1002A,/300-BD-1010,
+P-1002A,N2,nz_p1002a_n2,discharge,100,CL300,FL-CL300-RF,FLAN-WN-NPS4-CL300-RF (ASME B16.5 WN (lasflens) CL300 DN100: variant FLAN-WN-NPS4-CL300-RF van de catalogus van het project (asme); tables/b16_5_cl300.json#FLAN-WN-NPS4-CL300-RF),23500,2920,1213,0,-430,670,"0, 0, 1",'+Z,/100-BD-1122A/B1,/100-BD-1122A,
+P-1002B,N1,nz_p1002b_n1,suction,125,CL300,FL-CL300-RF,FLAN-WN-NPS5-CL300-RF (ASME B16.5 WN (lasflens) CL300 DN125: variant FLAN-WN-NPS5-CL300-RF van de catalogus van het project (asme); tables/b16_5_cl300.json#FLAN-WN-NPS5-CL300-RF),26000,2570,923,0,-780,380,"0, -1, 0",'-Y,/300-BD-1010/P-1002B,/300-BD-1010,
+P-1002B,N2,nz_p1002b_n2,discharge,100,CL300,FL-CL300-RF,FLAN-WN-NPS4-CL300-RF (ASME B16.5 WN (lasflens) CL300 DN100: variant FLAN-WN-NPS4-CL300-RF van de catalogus van het project (asme); tables/b16_5_cl300.json#FLAN-WN-NPS4-CL300-RF),26000,2920,1213,0,-430,670,"0, 0, 1",'+Z,/100-BD-1122B/B1,/100-BD-1122B,
+P-1003,N1,nz_p1003_n1,suction,80,CL300,FL-CL300-RF,FLAN-WN-NPS3-CL300-RF (ASME B16.5 WN (lasflens) CL300 DN80: variant FLAN-WN-NPS3-CL300-RF van de catalogus van het project (asme); tables/b16_5_cl300.json#FLAN-WN-NPS3-CL300-RF),29500,2670,923,0,-605,280,"0, -1, 0",'-Y,/300-BD-1010/P-1003,/300-BD-1010,
+P-1003,N2,nz_p1003_n2,discharge,50,CL300,FL-CL300-RF,FLAN-WN-NPS2-CL300-RF (ASME B16.5 WN (lasflens) CL300 DN50: variant FLAN-WN-NPS2-CL300-RF van de catalogus van het project (asme); tables/b16_5_cl300.json#FLAN-WN-NPS2-CL300-RF),29500,2920,1123,0,-355,480,"0, 0, 1",'+Z,/80-BD-1030/B1,/80-BD-1030,
+T-1001,N1,nz_t1001_n1,inlet,100,unresolved,FL-CL300-RF,unresolved,2500,-1000,20100,2500,-1000,20100,"0, 0, 1",'+Z,/100-BD-1001/B1,/100-BD-1001,
+T-1001,N10,nz_t1001_n10,outlet,300,unresolved,FL-CL300-RF,unresolved,0,0,3200,0,0,3200,"0, 0, -1",'-Z,/300-BD-1010/H,/300-BD-1010,
+T-1001,N11,nz_t1001_n11,outlet,50,unresolved,FL-CL300-RF,unresolved,0,-1500,3200,0,-1500,3200,"0, 0, -1",'-Z,/50-BD-1011/B1,/50-BD-1011,
+T-1001,N2,nz_t1001_n2,inlet,200,unresolved,FL-CL300-RF,unresolved,1500,-1550,20100,1500,-1550,20100,"0, 0, 1",'+Z,/200-BD-1002/B1,/200-BD-1002,
+T-1001,N3,nz_t1001_n3,outlet,100,unresolved,FL-CL300-RF,unresolved,-2500,-2100,20100,-2500,-2100,20100,"0, 0, 1",'+Z,/100-BD-1003/B1,/100-BD-1003,
+T-1001,N4A,nz_t1001_n4a,outlet,150,unresolved,FL-CL150-RF,unresolved,-600,1200,20100,-600,1200,20100,"0, 0, 1",'+Z,/150-FL-1005/B2,/150-FL-1005,
+T-1001,N4B,nz_t1001_n4b,outlet,150,unresolved,FL-CL150-RF,unresolved,1200,2200,20100,1200,2200,20100,"0, 0, 1",'+Z,/150-FL-1005/B1,/150-FL-1005,
+T-1001,N5,nz_t1001_n5,instrument,50,unresolved,FL-CL300-RF,unresolved,-1800,500,20100,-1800,500,20100,"0, 0, 1",'+Z,vrij (niet aangesloten),vrij (niet aangesloten),niet aangesloten
+T-1001,N6,nz_t1001_n6,instrument,50,unresolved,FL-CL300-RF,unresolved,-1800,1500,20100,-1800,1500,20100,"0, 0, 1",'+Z,vrij (niet aangesloten),vrij (niet aangesloten),niet aangesloten
+T-1001,N7,nz_t1001_n7,inlet,100,unresolved,FL-CL300-RF,unresolved,2500,-50,20100,2500,-50,20100,"0, 0, 1",'+Z,/100-BD-1020/B1,/100-BD-1020,
+T-1001,N8,nz_t1001_n8,inlet,80,unresolved,FL-CL300-RF,unresolved,1500,-450,20100,1500,-450,20100,"0, 0, 1",'+Z,/80-BD-1030/B1,/80-BD-1030,
+T-1001,N9A,nz_t1001_n9a,instrument,50,unresolved,FL-CL300-RF,unresolved,-2600,500,20100,-2600,500,20100,"0, 0, 1",'+Z,vrij (niet aangesloten),vrij (niet aangesloten),niet aangesloten
+T-1001,N9B,nz_t1001_n9b,instrument,50,unresolved,FL-CL300-RF,unresolved,-2600,1500,20100,-2600,1500,20100,"0, 0, 1",'+Z,vrij (niet aangesloten),vrij (niet aangesloten),niet aangesloten

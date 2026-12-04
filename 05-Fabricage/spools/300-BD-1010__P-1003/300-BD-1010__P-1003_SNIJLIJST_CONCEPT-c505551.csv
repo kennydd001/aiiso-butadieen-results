@@ -1,0 +1,3 @@
+piece,spool,length_mm,bore,item,from,to
+S13-P1,S13,120.0,100,PIPE-NPS4-SCHSTD-A106B,co_300bd1010_red3/p2,co_300bd1010_valvballnpsclrf7-fl-in/p1
+S14-P1,S14,1420.7,100,PIPE-NPS4-SCHSTD-A106B,co_300bd1010_valvballnpsclrf7-fl-out/p1,co_300bd1010_red5_1/p1

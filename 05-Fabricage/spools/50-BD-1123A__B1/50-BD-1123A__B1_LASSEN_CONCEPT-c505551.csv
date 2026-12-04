@@ -1,0 +1,14 @@
+weld,spool,kind,ref
+W1,S1,shop,head
+W2,S1,shop,co_50bd1123a_b1_e1/p1
+W3,S1,shop,co_50bd1123a_b1_e1/p2
+W4,S1,shop,co_50bd1123a_valvcontrolnpsclrf1-fl-in/p1
+W5,S2,shop,co_50bd1123a_valvchecknpsclrf1-fl-out/p1
+W6,S2,shop,co_50bd1123a_valvgatenpsclrf1-fl-in/p1
+W7,S3,shop,co_50bd1123a_valvgatenpsclrf1-fl-out/p1
+W8,S3,shop,co_50bd1123a_b1_e2/p1
+W9,S3,shop,co_50bd1123a_b1_e2/p2
+W10,S3,shop,co_50bd1123a_tee1/p1
+W11,S3,shop,co_50bd1123a_b1_e3/p1
+W12,S3,shop,co_50bd1123a_b1_e3/p2
+W13,S3,shop,tail

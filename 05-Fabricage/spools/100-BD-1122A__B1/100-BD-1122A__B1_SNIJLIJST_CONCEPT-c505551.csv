@@ -1,0 +1,9 @@
+piece,spool,length_mm,bore,item,from,to
+S1-P1,S1,596.1,100,PIPE-NPS4-SCHSTD-A106B,co_100bd1122a_b1_fl1/p1,co_100bd1122a_asmeinstorificebcldn1/p1
+S1-P2,S1,604.6,100,PIPE-NPS4-SCHSTD-A106B,co_100bd1122a_asmeinstorificebcldn1/p2,co_100bd1122a_b1_t/p1
+S1-P3,S1,1095.0,100,PIPE-NPS4-SCHSTD-A106B,co_100bd1122a_b1_t/p2,co_100bd1122a_valvchecknpsclrf1-fl-in/p1
+S2-P1,S2,163.5,100,PIPE-NPS4-SCHSTD-A106B,co_100bd1122a_valvchecknpsclrf1-fl-out/p1,co_100bd1122a_valvballnpsclrf1-fl-in/p1
+S3-P1,S3,462.1,100,PIPE-NPS4-SCHSTD-A106B,co_100bd1122a_valvballnpsclrf1-fl-out/p1,co_100bd1122a_b1_e1/p1
+S3-P2,S3,1108.0,100,PIPE-NPS4-SCHSTD-A106B,co_100bd1122a_b1_e1/p2,co_100bd1122a_tee1/p1
+S3-P3,S3,1108.0,100,PIPE-NPS4-SCHSTD-A106B,co_100bd1122a_tee1/p2,co_100bd1122a_b1_e2/p1
+S3-P4,S3,885.9,100,PIPE-NPS4-SCHSTD-A106B,co_100bd1122a_b1_e2/p2,tail
